@@ -1,0 +1,23 @@
+{
+  "name": "atlas-fit",
+  "private": true,
+  "packageManager": "bun@1.5.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bun run --parallel dev:api dev:web dev:dashboard",
+    "dev:api": "bun --filter @atlas-fit/api dev",
+    "dev:web": "bun --filter @atlas-fit/web dev",
+    "dev:dashboard": "bun --filter @atlas-fit/dashboard dev",
+    "build": "bun --filter '*' build",
+    "check": "bun --filter '*' check",
+    "db:generate": "bun --cwd packages/db run db:generate",
+    "db:migrate": "bun --cwd packages/db run db:migrate",
+    "db:studio": "bun --cwd packages/db run db:studio"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
