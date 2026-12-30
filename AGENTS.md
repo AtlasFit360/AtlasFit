@@ -33,6 +33,7 @@ Elegir las verificaciones según el alcance del cambio. El pre-commit ejecuta li
 
 - API: organizar cada funcionalidad por vertical en `apps/api/src/features/<funcionalidad>`, agrupando rutas y lógica relacionada; componerla en `apps/api/src/app.ts`. El punto de entrada `src/index.ts` inicia el servidor. `GET /health` es el ejemplo existente.
 - SvelteKit: las rutas viven en `src/routes` de cada aplicación. Ambas usan `adapter-auto`; seleccionar un adaptador de producción cuando se conozca el entorno de despliegue.
+- Estilos: usar Tailwind CSS para maquetar y estilizar las interfaces, aprovechando los tokens del tema compartido en `packages/ui/src/styles.css`.
 - UI: reutilizar los componentes de `packages/ui/src/components/ui` y sus exports `@packages/ui/*`. El tema global está en `packages/ui/src/styles.css` y se importa en los layouts mediante `@packages/ui/styles.css`. Mantener la paleta cálida, negro, acento lima y tipografía condensada existentes. Al agregar un componente compartido, declarar sus dependencias y exportarlo en `packages/ui/package.json`. El CLI de shadcn no está configurado para escribir directamente en este paquete.
 - Código compartido: colocar contratos o utilidades independientes del dominio visual en `packages/common`, evitando duplicación entre workspaces.
 - Variables de entorno: usar `.env.example` como referencia; no versionar credenciales ni archivos `.env`.

@@ -3,6 +3,7 @@
   import Badge from './components/ui/badge/index.svelte'
   import Card from './components/ui/card/index.svelte'
   import Input from './components/ui/input/index.svelte'
+  import Logo from './Logo.svelte'
 
   let { area = 'Web' }: { area?: string } = $props()
 </script>
@@ -19,9 +20,7 @@
       class="flex items-center gap-2 text-sm font-semibold tracking-tight"
       aria-label="Atlas Fit, inicio"
     >
-      <span aria-hidden="true" class="grid grid-cols-3 gap-[2px]">
-        {#each Array(9) as _}<span class="size-1.5 rounded-full bg-current"></span>{/each}
-      </span>
+      <Logo class="size-14" />
       Atlas Fit
     </a>
     <nav aria-label="Navegación principal" class="hidden items-center gap-9 text-sm md:flex">
@@ -29,7 +28,7 @@
       <a class="hover:opacity-60" href="#componentes">Componentes</a>
       <a class="hover:opacity-60" href="#estilo">Estilo</a>
     </nav>
-    <Button href="#componentes">Explorar <span aria-hidden="true">↗</span></Button>
+    <Button href="/login">Iniciar sesión <span aria-hidden="true">↗</span></Button>
   </header>
 
   <main id="inicio">

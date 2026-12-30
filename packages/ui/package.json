@@ -9,17 +9,21 @@
     "./badge": "./src/components/ui/badge/index.svelte",
     "./card": "./src/components/ui/card/index.svelte",
     "./input": "./src/components/ui/input/index.svelte",
-    "./design-system": "./src/DesignSystem.svelte"
+    "./design-system": "./src/DesignSystem.svelte",
+    "./auth": "./src/Auth.svelte",
+    "./logo": "./src/Logo.svelte"
   },
   "dependencies": {
     "@fontsource-variable/inter": "6.0.1",
     "@fontsource-variable/jetbrains-mono": "6.0.1",
     "@fontsource/anton": "6.0.1",
+    "@tanstack/svelte-form": "1.33.6",
     "cn": "0.5.2",
     "shadcn-svelte": "1.8.2",
     "tailwind-variants": "3.3.1",
     "tailwindcss": "4.3.5",
-    "tw-animate-css": "1.5.0"
+    "tw-animate-css": "1.5.0",
+    "zod": "4.6.7"
   },
   "peerDependencies": {
     "svelte": "5.63.1"
