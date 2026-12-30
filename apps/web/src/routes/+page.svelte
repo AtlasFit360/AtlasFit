@@ -1,4 +1,5 @@
-<svelte:head><title>Atlas Fit | web</title></svelte:head>
+<script lang="ts">
+  import DesignSystem from '@packages/ui/design-system'
+</script>
 
-<h1>Atlas Fit — web</h1>
-<p>Proyecto inicial con SvelteKit.</p>
+<DesignSystem area="Web" />

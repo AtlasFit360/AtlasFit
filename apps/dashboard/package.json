@@ -2,6 +2,24 @@
   "name": "@atlas-fit/dashboard",
   "private": true,
   "type": "module",
-  "scripts": { "dev": "vite dev --host 127.0.0.1 --port 5174", "build": "vite build", "preview": "vite preview", "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json" },
-  "devDependencies": { "@sveltejs/adapter-auto": "^6.0.0", "@sveltejs/kit": "^2.0.0", "@sveltejs/vite-plugin-svelte": "^6.0.0", "svelte": "^5.0.0", "svelte-check": "^4.0.0", "typescript": "^5.9.3", "vite": "^7.0.0" }
+  "scripts": {
+    "dev": "vite dev --host 127.0.0.1 --port 5174",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-auto": "6.1.1",
+    "@sveltejs/kit": "2.70.4",
+    "@sveltejs/vite-plugin-svelte": "6.2.4",
+    "@tailwindcss/vite": "4.3.5",
+    "svelte": "5.63.1",
+    "svelte-check": "4.8.2",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  },
+  "dependencies": {
+    "@packages/ui": "workspace:*"
+  }
 }

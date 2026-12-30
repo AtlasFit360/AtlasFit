@@ -10,9 +10,9 @@
   "dependencies": {
     "@atlas-fit/common": "workspace:*",
     "@atlas-fit/db": "workspace:*",
-    "elysia": "^1.4.0"
+    "elysia": "1.4.34"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "1.5.0"
   }
 }

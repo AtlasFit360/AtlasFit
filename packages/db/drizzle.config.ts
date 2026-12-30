@@ -1,5 +1,5 @@
-import { defineConfig } from 'drizzle-kit';
-import './src/env';
+import { defineConfig } from 'drizzle-kit'
+import './src/env'
 
 export default defineConfig({
   dialect: 'turso',
@@ -9,4 +9,4 @@ export default defineConfig({
     url: process.env.TURSO_DATABASE_URL || '',
     authToken: process.env.TURSO_AUTH_TOKEN || undefined
   }
-});
+})

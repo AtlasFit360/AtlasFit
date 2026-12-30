@@ -15,9 +15,15 @@
     "check": "bun --filter '*' check",
     "db:generate": "bun --cwd packages/db run db:generate",
     "db:migrate": "bun --cwd packages/db run db:migrate",
-    "db:studio": "bun --cwd packages/db run db:studio"
+    "db:studio": "bun --cwd packages/db run db:studio",
+    "lint": "vp lint",
+    "lint:fix": "vp lint --fix",
+    "format": "vp fmt",
+    "format:check": "vp fmt --check",
+    "hooks:install": "git config --local core.hooksPath .githooks"
   },
   "devDependencies": {
-    "typescript": "^5.9.3"
+    "typescript": "5.9.3",
+    "vite-plus": "1.12.0"
   }
 }

@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+
+cd "$(git rev-parse --show-toplevel)"
+
+if ! command -v bun >/dev/null 2>&1; then
+  printf '%s\n' 'Error: Bun debe estar instalado y disponible en el PATH para ejecutar el pre-commit.' >&2
+  exit 1
+fi
+
+bun run lint
+bun run format:check
+bun run check
